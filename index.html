@@ -1,14 +1,124 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Riya Kumari | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+
+  <!-- Navbar -->
+  <nav>
+    <h2 class="logo">Riya.</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Hi, I'm <span>Riya Kumari</span></h1>
+    <p>Computer Science Engineering Undergraduate | Software Developer</p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      Detail-oriented Computer Science Engineering undergraduate with strong
+      fundamentals in software development, frontend engineering, and applied
+      machine learning research. Experienced in building responsive web
+      interfaces, integrating APIs, and developing deep learning models for
+      real-world medical applications.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h2>Technical Skills</h2>
+    <div class="skills-container">
+      <div class="skill">Python</div>
+      <div class="skill">Java</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">SQL</div>
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">React</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">MySQL</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>MBATransNet – Skin Lesion Segmentation</h3>
+      <p>
+        Hybrid CNN–Transformer model for melanoma lesion segmentation with
+        Boundary-Aware Attention. Achieved 88.92% Dice Score on ISIC 2018 dataset.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Weather Dashboard Application</h3>
+      <p>
+        Real-time weather dashboard using OpenWeather API and JavaScript Fetch API.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>E-Commerce Product Catalogue</h3>
+      <p>
+        Responsive React-based product catalogue with search and filter features.
+      </p>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section">
+    <h2>Education</h2>
+    <ul>
+      <li>
+        <strong>B.Tech – CSE</strong> <br/>
+        Guru Nanak Institute of Technology, Kolkata (2022–2026) <br/>
+        CGPA: 8.15
+      </li>
+      <li>
+        <strong>Diploma – Civil Engineering</strong> <br/>
+        Indo Global College of Engineering, Mohali (2022)
+      </li>
+      <li>
+        <strong>CBSE Class X</strong> <br/>
+        St. Xavier’s English Medium School – 82.66%
+      </li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:sendtoriya2026@gmail.com">sendtoriya2026@gmail.com</a></p>
+    <p>Phone: +91-9608028977</p>
+    <p>
+      LinkedIn:
+      <a href="https://linkedin.com/in/riyakumari" target="_blank">
+        linkedin.com/in/riyakumari
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Riya Kumari. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>

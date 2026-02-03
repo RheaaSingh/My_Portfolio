@@ -1,1 +1,108 @@
-/* Add styles here */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  body {
+    background: #f5f7fa;
+    color: #333;
+  }
+  
+  /* Navbar */
+  nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #111;
+  }
+  
+  nav .logo {
+    color: #00bcd4;
+  }
+  
+  nav ul {
+    display: flex;
+    list-style: none;
+  }
+  
+  nav ul li {
+    margin-left: 20px;
+  }
+  
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  /* Hero */
+  .hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #00bcd4, #2196f3);
+    color: white;
+    text-align: center;
+  }
+  
+  .hero span {
+    color: #ffeb3b;
+  }
+  
+  .btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #111;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+  }
+  
+  /* Sections */
+  .section {
+    padding: 60px 80px;
+  }
+  
+  .section h2 {
+    margin-bottom: 20px;
+    color: #2196f3;
+  }
+  
+  /* Skills */
+  .skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  .skill {
+    background: #2196f3;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+  }
+  
+  /* Projects */
+  .project {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-left: 5px solid #00bcd4;
+  }
+  
+  /* Contact */
+  .contact a {
+    color: #2196f3;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: white;
+  }
+  
